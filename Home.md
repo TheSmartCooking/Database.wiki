@@ -9,17 +9,13 @@ Install the package:
 sudo apt install mariadb-server
 ```
 
-Ensure that MariaDB is running with the `systemctl start` command:
-```sh
-sudo mysql_secure_installation
-```
-
 ## Step 2 - Configuring MariaDB
 
+Ensure that MariaDB is running with the `systemctl start` command.
+
 ```sh
 sudo mysql_secure_installation
 ```
-
 No need to set root password, then I recommend choosing `yes` to all the following options.
 
 ## Step 3 - Creating an Admin user
