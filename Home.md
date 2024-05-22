@@ -72,3 +72,9 @@ WHERE schema_name NOT IN ('information_schema', 'mysql', 'performance_schema', '
 ```sql
 USE <database>;
 ```
+
+## Show the tables
+
+```sql
+SHOW tables;
+```
