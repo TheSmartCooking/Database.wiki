@@ -54,7 +54,7 @@ mysql -u <username> -p -h <ip_adress>
 All the databases:
 
 ```sh
-show databases;
+SHOW databases;
 ```
 
 Only the created (unrequired) databases: 
@@ -70,5 +70,5 @@ WHERE schema_name NOT IN ('information_schema', 'mysql', 'performance_schema', '
 ## Select a database
 
 ```sql
-use <database>;
+USE <database>;
 ```
