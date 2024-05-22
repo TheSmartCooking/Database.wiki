@@ -90,3 +90,11 @@ Table configuration:
 ```sql
 DESCRIBE <table_name>
 ```
+
+# Use code files
+
+## Create the tables from an SQL file
+
+```sh
+mysql -u <username> -p < <filename.sql>
+```
