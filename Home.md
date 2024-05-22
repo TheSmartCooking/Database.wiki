@@ -24,7 +24,7 @@ No need to set root password, then I recommend choosing `yes` to all the followi
 sudo mariadb
 ```
 ```sql
-GRANT ALL ON *.* TO 'admin'@'localhost' IDENTIFIED BY 'password' WITH GRANT OPTION;
+GRANT ALL ON *.* TO '<username>'@'localhost' IDENTIFIED BY '<password>' WITH GRANT OPTION;
 ```
 ```sql
 FLUSH PRIVILEGES;
@@ -40,13 +40,13 @@ exit
 Login with the following command:
 
 ```sh
-mysql -u admin -p
+mysql -u <username> -p
 ```
 
 From a remote location:
 
 ```sh
-mysql -u admin -p -h ip_adress
+mysql -u <username> -p -h <ip_adress>
 ```
 
 ## List the databases
@@ -67,3 +67,8 @@ WHERE schema_name NOT IN ('information_schema', 'mysql', 'performance_schema', '
 
 ## Create a new database
 
+## Select a database
+
+```sql
+use <database>;
+```
