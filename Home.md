@@ -79,6 +79,14 @@ USE <database>;
 
 ## Show the tables
 
+Tables list:
+
 ```sql
 SHOW tables;
+```
+
+Table configuration:
+
+```sql
+DESCRIBE <table_name>
 ```
