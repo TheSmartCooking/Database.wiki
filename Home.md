@@ -91,10 +91,30 @@ Table configuration:
 DESCRIBE <table_name>
 ```
 
-# Use code files
+# Use files
 
 ## Create the tables from an SQL file
 
 ```sh
 mysql -u <username> -p < <filename.sql>
+```
+
+## Backup and restore a database
+
+```sh
+mysqldump -u <username> -p <db_name> > <db_backup_name>.sql
+```
+
+```sh
+gunzip <db_backup_name>.sql | mysqldump -u <username> -p <db_name>
+```
+
+## Backup and restore a table
+
+```sh
+mysqldump -u <username> -p <table1_name> <table2_name> | gzip > <table_backup_name>.sql.gz
+```
+
+```sh
+gunzip < <table_backup_name>.sql.gz | mysql -u <username> -p <table_name>
 ```
