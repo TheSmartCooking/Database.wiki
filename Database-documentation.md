@@ -128,9 +128,7 @@ Stores comments on recipes made by users.
 Stores likes on comments, allowing users to appreciate others' comments.
 
 | Column       | Data Type          | Description                          | Justification                                           |
-|--------------|---------------------|--------------------------------------|
-
----------------------------------------------------------|
+|--------------|---------------------|--------------------------------------|---------------------------------------------------------|
 | `like_id`    | INT AUTO_INCREMENT | Primary key.                         | Uniquely identifies each like.                          |
 | `person_id`  | INT                | Foreign key to `person(person_id)`.  | Links the like to the user who made it.                 |
 | `comment_id` | INT                | Foreign key to `comment(comment_id)`. | Associates the like with a specific comment.            |
