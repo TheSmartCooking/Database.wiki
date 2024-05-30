@@ -102,7 +102,15 @@ mysql -u <username> -p < <filename.sql>
 OR
 
 ```sql
-source <filename.sql>
+myslq -u <username> -p
+```
+
+```sql
+use <db_name>;
+```
+
+```sql
+source <filename.sql>;
 ```
 
 ## Backup and restore a database
