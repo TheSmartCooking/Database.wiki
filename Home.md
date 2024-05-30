@@ -99,6 +99,12 @@ DESCRIBE <table_name>
 mysql -u <username> -p < <filename.sql>
 ```
 
+OR
+
+```sql
+source <filename.sql>
+```
+
 ## Backup and restore a database
 
 ```sh
